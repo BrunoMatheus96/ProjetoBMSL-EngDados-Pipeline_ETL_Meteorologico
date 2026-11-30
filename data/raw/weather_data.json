@@ -1,0 +1,48 @@
+{
+    "coord": {
+        "lon": -46.6361,
+        "lat": -23.5475
+    },
+    "weather": [
+        {
+            "id": 501,
+            "main": "Rain",
+            "description": "moderate rain",
+            "icon": "10n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 20.8,
+        "feels_like": 21.34,
+        "temp_min": 20.25,
+        "temp_max": 21.75,
+        "pressure": 1018,
+        "humidity": 92,
+        "sea_level": 1018,
+        "grnd_level": 928
+    },
+    "visibility": 6000,
+    "wind": {
+        "speed": 5.66,
+        "deg": 190
+    },
+    "rain": {
+        "1h": 1.27
+    },
+    "clouds": {
+        "all": 75
+    },
+    "dt": 1795658390,
+    "sys": {
+        "type": 1,
+        "id": 8394,
+        "country": "BR",
+        "sunrise": 1795594305,
+        "sunset": 1795642540
+    },
+    "timezone": -10800,
+    "id": 3448439,
+    "name": "São Paulo",
+    "cod": 200
+}

@@ -1,16 +1,14 @@
 import json
-import logging
-
 import requests
 
 from src.config.settings import OUTPUT_RAW_PATH
 from src.connectors.api_get_weather import get_weather
-from utils.logging_config import get_logger
+from src.utils.logging_config import get_logger
 
 logger = get_logger(__name__)
 
 # def extract_weather_data(o que a função vai receber: o tipo) -> o que a função vai retornar:
-def extract_weather_data(city: str = "Sao Paulo,BR") -> dict:
+def extract_weather_data(city: str) -> dict:
     try:
         data = get_weather(city)
     except requests.RequestException as e:

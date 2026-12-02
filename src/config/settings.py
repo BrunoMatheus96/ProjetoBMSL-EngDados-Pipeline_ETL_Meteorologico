@@ -9,6 +9,16 @@ load_dotenv(BASE_DIR / ".env")
 
 API_KEY = os.getenv("API_KEY")
 
+DATABASE = os.getenv("DATABASE")
+
+USER = os.getenv("USER")
+
+PASSWORD = os.getenv("PASSWORD")
+
+PORT = os.getenv("PORT")
+
+DB_HOST = os.getenv("DB_HOST")
+
 BASE_URL = os.getenv("BASE_URL", "https://api.openweathermap.org/data/2.5")
 
 OUTPUT_RAW_PATH = BASE_DIR / "data" / "raw" / "weather_data.json"

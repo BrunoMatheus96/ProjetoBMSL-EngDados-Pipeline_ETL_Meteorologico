@@ -140,7 +140,3 @@ def data_transformations() -> pd.DataFrame:
     logger.info("✓ Transformações concluídas\n")
 
     return df_df_transformed
-
-
-if __name__ == "__main__":
-    print(data_transformations().head().T)

@@ -17,7 +17,7 @@ PASSWORD = os.getenv("PASSWORD")
 
 PORT = os.getenv("PORT")
 
-DB_HOST = os.getenv("DB_HOST")
+DB_HOST = os.getenv("WEATHER_DB_HOST")
 
 BASE_URL = os.getenv("BASE_URL", "https://api.openweathermap.org/data/2.5")
 
